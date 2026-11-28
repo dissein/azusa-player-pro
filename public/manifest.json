@@ -1,0 +1,90 @@
+{
+  "manifest_version": 3,
+  "name": "电梓播放器 Pro - 第三方 Bilibili 高音质音频播放器",
+  "version": "3.0.0",
+  "description": "Azusa Player Pro：后台静默播放（无需单开标签页）、支持 Hi-Res FLAC / 192K 音频、5 段均衡器、响度均衡、智能搜索、侧边栏与歌词同步。",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "电梓播放器 Pro",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "options_page": "app.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.bilibili.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "offscreen",
+    "sidePanel",
+    "declarativeNetRequest",
+    "storage",
+    "contextMenus",
+    "notifications",
+    "alarms"
+  ],
+  "host_permissions": [
+    "*://*.bilibili.com/*",
+    "*://*.bilivideo.com/*",
+    "*://*.bilivideo.cn/*",
+    "*://*.acgvideo.com/*",
+    "*://*.hdslb.com/*",
+    "*://*.akamaized.net/*",
+    "*://b23.tv/*",
+    "*://*.y.qq.com/*",
+    "*://music.163.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "commands": {
+    "toggle-play": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "播放 / 暂停"
+    },
+    "next-track": {
+      "suggested_key": {
+        "default": "Alt+Shift+Right"
+      },
+      "description": "下一首"
+    },
+    "prev-track": {
+      "suggested_key": {
+        "default": "Alt+Shift+Left"
+      },
+      "description": "上一首"
+    },
+    "open-sidepanel": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "打开侧边栏播放器"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ],
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, HEAD, OPTIONS" },
+        { "header": "Access-Control-Allow-Headers", "operation": "set", "value": "Range, Origin, Accept, Content-Type" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||bilivideo.com",
+      "excludedInitiatorDomains": ["bilibili.com"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ],
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, HEAD, OPTIONS" },
+        { "header": "Access-Control-Allow-Headers", "operation": "set", "value": "Range, Origin, Accept, Content-Type" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||bilivideo.cn",
+      "excludedInitiatorDomains": ["bilibili.com"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ],
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, HEAD, OPTIONS" },
+        { "header": "Access-Control-Allow-Headers", "operation": "set", "value": "Range, Origin, Accept, Content-Type" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||acgvideo.com",
+      "excludedInitiatorDomains": ["bilibili.com"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ],
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, HEAD, OPTIONS" },
+        { "header": "Access-Control-Allow-Headers", "operation": "set", "value": "Range, Origin, Accept, Content-Type" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||akamaized.net",
+      "excludedInitiatorDomains": ["bilibili.com"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ],
+      "responseHeaders": [
+        { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||hdslb.com",
+      "excludedInitiatorDomains": ["bilibili.com"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://www.bilibili.com/" },
+        { "header": "Origin", "operation": "set", "value": "https://www.bilibili.com" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||api.bilibili.com",
+      "excludedInitiatorDomains": ["bilibili.com"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://y.qq.com/" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||y.qq.com"
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Referer", "operation": "set", "value": "https://music.163.com/" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||music.163.com"
+    }
+  }
+]
